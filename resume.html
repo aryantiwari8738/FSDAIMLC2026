@@ -1,0 +1,286 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aryan Tiwari | Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .resume {
+            max-width: 850px;
+            margin: 40px auto;
+            background: white;
+            padding: 45px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        .header h3 {
+            font-weight: normal;
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .contact {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact span {
+            margin-right: 15px;
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 6px;
+        }
+
+        section p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skills span {
+            background: #f0f0f0;
+            padding: 7px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .item {
+            margin-bottom: 18px;
+        }
+
+        .item h3 {
+            font-size: 17px;
+            margin-bottom: 3px;
+        }
+
+        .item .date {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 6px;
+        }
+
+        .download {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            border: none;
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #555;
+        }
+
+        @media (max-width: 600px) {
+            .resume {
+                margin: 10px;
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 30px;
+            }
+
+            .contact span {
+                display: block;
+                margin-bottom: 5px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .resume {
+                margin: 0;
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .download {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="resume">
+
+        <div class="header">
+            <h1>Aryan Tiwari</h1>
+
+            <h3>B.Tech AIML Student</h3>
+
+            <div class="contact">
+                <span>📧 aryantiwari1220@gmail.com</span>
+                <span>📱 +91 8738993999</span>
+                <span>📍 India</span>
+            </div>
+        </div>
+
+        <section>
+            <h2>About Me</h2>
+
+            <p>
+                I am a second-year B.Tech student specializing in
+                Artificial Intelligence and Machine Learning. I enjoy
+                learning how things work and building small projects
+                that help me improve my programming and development skills.
+                Currently, I am focusing on C++, Java, web development
+                and problem solving.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+
+            <div class="item">
+                <h3>B.Tech - Artificial Intelligence & Machine Learning</h3>
+
+                <div class="date">
+                    2024 - Present
+                </div>
+
+                <p>abes enginnering </p>
+            </div>
+
+            <div class="item">
+                <h3>Class XII</h3>
+
+                <div class="date">
+                    2024
+                </div>
+
+                <p>daffodils public school</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+
+            <div class="skills">
+                <span>C++</span>
+                <span>Java</span>
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Git & GitHub</span>
+                <span>Flutter</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="item">
+                <h3>NutriHeal</h3>
+
+                <p>
+                    A food ingredient scanning app that helps users
+                    understand ingredients and their possible effects.
+                    I worked with Flutter and machine learning-related
+                    tools while developing this project.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Campus Hub</h3>
+
+                <p>
+                    A college management idea designed to bring common
+                    college activities such as attendance, exam schedules,
+                    events and auditorium availability into one platform.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A simple personal website created using HTML, CSS
+                    and JavaScript to showcase my skills and projects.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Interests</h2>
+
+            <p>
+                Web Development · Programming · Artificial Intelligence ·
+                Problem Solving · Learning New Technologies
+            </p>
+        </section>
+
+        
+
+        <div class="download">
+            <button onclick="downloadResume()">
+                Download / Print Resume
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        function downloadResume() {
+            window.print();
+        }
+    </script>
+
+</body>
+</html>
+```
